@@ -1,0 +1,6 @@
+{
+  "name": "Portal IPL Perumahan",
+  "description": "Sistem pengelolaan dan pembayaran Iuran Pengelolaan Lingkungan (IPL) perumahan secara online untuk warga dan pengurus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
